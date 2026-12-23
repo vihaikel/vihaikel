@@ -12,7 +12,7 @@
 
 - I build machine learning models and the data pipelines that feed them.
 - I care about the whole path, from raw data to a model people can use.
-- Currently working on [CURRENT_FOCUS].
+- Currently working on developing RAG based AI for Document Q&A.
 
 ## Tech Stack
 
@@ -31,20 +31,20 @@ Add or remove icons by editing the comma-separated names after "i=".
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>[PROJECT_1_TITLE]</h3>
+      <h3>Vend AI</h3>
       <p><code>ML/AI Model</code></p>
-      <p>[PROJECT_1_DESCRIPTION]</p>
-      <p><b>Results:</b> [PROJECT_1_ACCURACY_OR_F1] · [PROJECT_1_DATA_VOLUME_OR_LATENCY]</p>
-      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-252730?style=flat-square&logo=pytorch&logoColor=A9FEF7" alt="PyTorch"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"></p>
-      <p><a href="https://github.com/vihaikel/[PROJECT_1_REPO]">View Repository →</a></p>
+      <p>Risk-based vendor recommendations for wedding souvenir and hamper shops. It combines a risk model with business rules, then ranks vendors by risk, price and lead time.</p>
+      <p><b>Results:</b> ROC-AUC 0.934 and F1 0.89 on 4,823 held-out vendors</p>
+      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/scikit--learn-252730?style=flat-square&logo=scikitlearn&logoColor=A9FEF7" alt="scikit-learn"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-252730?style=flat-square&logo=postgresql&logoColor=A9FEF7" alt="PostgreSQL"> <img src="https://img.shields.io/badge/React-252730?style=flat-square&logo=react&logoColor=A9FEF7" alt="React"></p>
+      <p><a href="https://github.com/vihaikel/Capstone-Project---VendAI">View Repository →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>[PROJECT_2_TITLE]</h3>
-      <p><code>ETL Data Pipeline</code></p>
-      <p>[PROJECT_2_DESCRIPTION]</p>
-      <p><b>Results:</b> [PROJECT_2_ACCURACY_OR_F1] · [PROJECT_2_DATA_VOLUME_OR_LATENCY]</p>
-      <p><img src="https://img.shields.io/badge/Apache_Spark-252730?style=flat-square&logo=apachespark&logoColor=A9FEF7" alt="Apache Spark"> <img src="https://img.shields.io/badge/Airflow-252730?style=flat-square&logo=apacheairflow&logoColor=A9FEF7" alt="Airflow"> <img src="https://img.shields.io/badge/PostgreSQL-252730?style=flat-square&logo=postgresql&logoColor=A9FEF7" alt="PostgreSQL"></p>
-      <p><a href="https://github.com/vihaikel/[PROJECT_2_REPO]">View Repository →</a></p>
+      <h3>CCTV Object Detection</h3>
+      <p><code>Computer Vision</code></p>
+      <p>A web app that detects and counts people and vehicles in CCTV video, live streams and images, using YOLOv8n exported to ONNX.</p>
+      <p><b>Highlights:</b> 5 object classes · runs on CPU, no GPU needed</p>
+      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/YOLOv8n-252730?style=flat-square&logo=ultralytics&logoColor=A9FEF7" alt="YOLOv8n"> <img src="https://img.shields.io/badge/ONNX-252730?style=flat-square&logo=onnx&logoColor=A9FEF7" alt="ONNX"> <img src="https://img.shields.io/badge/OpenCV-252730?style=flat-square&logo=opencv&logoColor=A9FEF7" alt="OpenCV"> <img src="https://img.shields.io/badge/Streamlit-252730?style=flat-square&logo=streamlit&logoColor=A9FEF7" alt="Streamlit"> <img src="https://img.shields.io/badge/Docker-252730?style=flat-square&logo=docker&logoColor=A9FEF7" alt="Docker"></p>
+      <p><a href="https://github.com/vihaikel/CCTV-Object-Detection-using-YOLOv8n">View Repository →</a></p>
     </td>
   </tr>
   <tr>
