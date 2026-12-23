@@ -33,18 +33,18 @@ Add or remove icons by editing the comma-separated names after "i=".
     <td width="50%" valign="top">
       <h3>Vend AI</h3>
       <p><code>ML/AI Model</code></p>
-      <p>Risk-based vendor recommendations for wedding souvenir and hamper shops. It combines a risk model with business rules, then ranks vendors by risk, price and lead time.</p>
-      <p><b>Results:</b> ROC-AUC 0.934 and F1 0.89 on 4,823 held-out vendors</p>
-      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/scikit--learn-252730?style=flat-square&logo=scikitlearn&logoColor=A9FEF7" alt="scikit-learn"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-252730?style=flat-square&logo=postgresql&logoColor=A9FEF7" alt="PostgreSQL"> <img src="https://img.shields.io/badge/React-252730?style=flat-square&logo=react&logoColor=A9FEF7" alt="React"></p>
-      <p><a href="https://github.com/vihaikel/Capstone-Project---VendAI">View Repository →</a></p>
+      <p>Recommends vendors for wedding souvenir shops, ranked by risk, price and lead time.</p>
+      <p><b>Highlights:</b> ROC-AUC 0.934 · F1 0.89 (test)</p>
+      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/scikit--learn-252730?style=flat-square&logo=scikitlearn&logoColor=A9FEF7" alt="scikit-learn"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-252730?style=flat-square&logo=postgresql&logoColor=A9FEF7" alt="PostgreSQL"></p>
+      <p><a href="https://github.com/vihaikel/Capstone-Project---VendAI"><img src="https://img.shields.io/badge/View_Repository_%E2%86%92-252730?style=for-the-badge&logo=github&logoColor=A9FEF7" alt="View the Vend AI repository"></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>CCTV Object Detection</h3>
       <p><code>Computer Vision</code></p>
-      <p>A web app that detects and counts people and vehicles in CCTV video, live streams and images, using YOLOv8n exported to ONNX.</p>
-      <p><b>Highlights:</b> 5 object classes · runs on CPU, no GPU needed</p>
-      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/YOLOv8n-252730?style=flat-square&logo=ultralytics&logoColor=A9FEF7" alt="YOLOv8n"> <img src="https://img.shields.io/badge/ONNX-252730?style=flat-square&logo=onnx&logoColor=A9FEF7" alt="ONNX"> <img src="https://img.shields.io/badge/OpenCV-252730?style=flat-square&logo=opencv&logoColor=A9FEF7" alt="OpenCV"> <img src="https://img.shields.io/badge/Streamlit-252730?style=flat-square&logo=streamlit&logoColor=A9FEF7" alt="Streamlit"> <img src="https://img.shields.io/badge/Docker-252730?style=flat-square&logo=docker&logoColor=A9FEF7" alt="Docker"></p>
-      <p><a href="https://github.com/vihaikel/CCTV-Object-Detection-using-YOLOv8n">View Repository →</a></p>
+      <p>Web app that detects and counts people and vehicles in CCTV video and live streams.</p>
+      <p><b>Highlights:</b> 5 object classes · runs on CPU</p>
+      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/YOLOv8n-252730?style=flat-square&logo=ultralytics&logoColor=A9FEF7" alt="YOLOv8n"> <img src="https://img.shields.io/badge/ONNX_Runtime-252730?style=flat-square&logo=onnx&logoColor=A9FEF7" alt="ONNX Runtime"> <img src="https://img.shields.io/badge/Docker-252730?style=flat-square&logo=docker&logoColor=A9FEF7" alt="Docker"></p>
+      <p><a href="https://github.com/vihaikel/CCTV-Object-Detection-using-YOLOv8n"><img src="https://img.shields.io/badge/View_Repository_%E2%86%92-252730?style=for-the-badge&logo=github&logoColor=A9FEF7" alt="View the CCTV Object Detection repository"></a></p>
     </td>
   </tr>
   <tr>
@@ -53,9 +53,9 @@ Add or remove icons by editing the comma-separated names after "i=".
       <h3>[PROJECT_3_TITLE]</h3>
       <p><code>NLP/CV</code></p>
       <p>[PROJECT_3_DESCRIPTION]</p>
-      <p><b>Results:</b> [PROJECT_3_ACCURACY_OR_F1] · [PROJECT_3_DATA_VOLUME_OR_LATENCY]</p>
+      <p><b>Highlights:</b> [PROJECT_3_ACCURACY_OR_F1] · [PROJECT_3_DATA_VOLUME_OR_LATENCY]</p>
       <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/TensorFlow-252730?style=flat-square&logo=tensorflow&logoColor=A9FEF7" alt="TensorFlow"> <img src="https://img.shields.io/badge/scikit--learn-252730?style=flat-square&logo=scikitlearn&logoColor=A9FEF7" alt="scikit-learn"></p>
-      <p><a href="https://github.com/vihaikel/[PROJECT_3_REPO]">View Repository →</a></p>
+      <p><a href="https://github.com/vihaikel/[PROJECT_3_REPO]"><img src="https://img.shields.io/badge/View_Repository_%E2%86%92-252730?style=for-the-badge&logo=github&logoColor=A9FEF7" alt="View the [PROJECT_3_TITLE] repository"></a></p>
     </td>
     END SLOT 3 -->
     <!-- SLOT 4 OFF
@@ -63,9 +63,9 @@ Add or remove icons by editing the comma-separated names after "i=".
       <h3>[PROJECT_4_TITLE]</h3>
       <p><code>MLOps</code></p>
       <p>[PROJECT_4_DESCRIPTION]</p>
-      <p><b>Results:</b> [PROJECT_4_ACCURACY_OR_F1] · [PROJECT_4_DATA_VOLUME_OR_LATENCY]</p>
+      <p><b>Highlights:</b> [PROJECT_4_ACCURACY_OR_F1] · [PROJECT_4_DATA_VOLUME_OR_LATENCY]</p>
       <p><img src="https://img.shields.io/badge/Docker-252730?style=flat-square&logo=docker&logoColor=A9FEF7" alt="Docker"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"> <img src="https://img.shields.io/badge/Linux-252730?style=flat-square&logo=linux&logoColor=A9FEF7" alt="Linux"></p>
-      <p><a href="https://github.com/vihaikel/[PROJECT_4_REPO]">View Repository →</a></p>
+      <p><a href="https://github.com/vihaikel/[PROJECT_4_REPO]"><img src="https://img.shields.io/badge/View_Repository_%E2%86%92-252730?style=for-the-badge&logo=github&logoColor=A9FEF7" alt="View the [PROJECT_4_TITLE] repository"></a></p>
     </td>
     END SLOT 4 -->
   </tr>
