@@ -12,7 +12,7 @@
 
 - I build machine learning models and the data pipelines that feed them.
 - I care about the whole path, from raw data to a model people can use.
-- Currently working on developing RAG based AI for Document Q&A.
+- Currently building RAG based AI for Document Q&A.
 
 ## Tech Stack
 
