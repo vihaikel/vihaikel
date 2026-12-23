@@ -1,0 +1,21 @@
+# Settings for https://github.com/pedrocatalao/github-cool-readme (layout of v1.5 and newer).
+# Unknown keys are an error, so check the project's README before adding one.
+user: vihaikel
+
+show: [summary, languages, streaks, weekly, contributions]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: classic        # or floating, for a dot-LED display
+  color: cyan           # closest to #A9FEF7; cyber is magenta + cyan with a neon glow
+  background: 1e1f26
+  border: true          # classic only
+
+cards:
+  summary:
+    title: GitHub activity
+  languages:
+    hide: []            # e.g. [Jupyter Notebook, HTML] if they crowd out the rest
