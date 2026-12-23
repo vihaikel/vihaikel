@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-labelledby="t">
+  <title id="t">Hi, I'm Yoan Fandi Effendi. ML/AI Engineering and Data Engineering.</title>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x=".5" y=".5" width="839" height="179" rx="10" fill="#1E1F26" stroke="#363947"/>
+  <text x="40" y="58" font-size="17" fill="#A9FEF7">Hi, I'm</text>
+  <text x="38" y="102" font-size="40" font-weight="700" fill="#E6E8F0">Yoan Fandi Effendi</text>
+  <rect x="40" y="120" width="40" height="3" rx="1.5" fill="#FE428E"/>
+  <text x="40" y="150" font-size="16" fill="#E6E8F0">ML/AI Engineering &amp; Data Engineering</text>
+</svg>

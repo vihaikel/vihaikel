@@ -1,0 +1,30 @@
+name: Generate Contribution Animation
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # daily at 00:00 UTC (07:00 WIB)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generate Cannon Blast SVGs
+        uses: Man0dya/Readme-Contribution-Graph-Generator@v1.2.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          speed: normal # slow, normal or fast
+          max_targets: 75
+          output_dir: assets
+
+      - name: Commit and push updated SVGs
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore: update contribution animation [skip ci]"
+          file_pattern: assets/github-contribution-animation*.svg

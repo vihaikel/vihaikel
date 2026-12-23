@@ -1,20 +1,92 @@
-# 💫 About Me:
-🔭 I'm currently working on completing **Dicoding Bootcamp**<br>🍃 I study at **Surabaya State University**<br>🌱 Now I'm enjoying  learning **Web Development and Machine Learning**<br>
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Yoan Fandi Effendi. ML/AI Engineering and Data Engineering.">
 
+**Informatics Engineering undergraduate** at Universitas Negeri Surabaya (UNESA) · Banyuwangi, Indonesia
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yoanfnd._) 
+<p>
+  <a href="https://www.linkedin.com/in/yoan-fandi-effendi"><img src="https://img.shields.io/badge/LinkedIn-252730?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0E5RkVGNyI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
+  <a href="https://portoyoan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-252730?style=for-the-badge&logo=vercel&logoColor=F8D847" alt="Portfolio"></a>
+  <a href="mailto:yoanfandieffendi@gmail.com"><img src="https://img.shields.io/badge/Email-252730?style=for-the-badge&logo=gmail&logoColor=FE428E" alt="Email"></a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vihaikel&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vihaikel&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vihaikel&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+- I build machine learning models and the data pipelines that feed them.
+- I care about the whole path, from raw data to a model people can use.
+- Currently working on [CURRENT_FOCUS].
 
----
+## Tech Stack
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- To add or remove an icon, follow the comment at the top of assets/tech-stack-marquee.svg. -->
+<img src="assets/tech-stack-marquee.svg" width="100%" alt="Python, PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, FastAPI, SQL, PostgreSQL, Apache Spark, Apache Airflow, Docker, Git, Linux">
+
+<!--
+ALTERNATIVE: a hosted marquee (https://github.com/gian-gg/icon-marquee). To use it, replace the <img> above with this one.
+Add or remove icons by editing the comma-separated names after "i=".
+<img src="https://icon-marquee.giann.dev/v1/marquee?i=python,pytorch,tensorflow,scikitlearn,pandas,numpy,fastapi,sql,postgresql,apachespark,airflow,docker,git,linux&width=840" width="100%" alt="Tech stack">
+-->
+
+## Featured Projects
+
+<!-- Slots 3 and 4 are off. To turn one on, delete its "SLOT n OFF" line and its "END SLOT n" line. Keep blank lines out of the table. -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>[PROJECT_1_TITLE]</h3>
+      <p><code>ML/AI Model</code></p>
+      <p>[PROJECT_1_DESCRIPTION]</p>
+      <p><b>Results:</b> [PROJECT_1_ACCURACY_OR_F1] · [PROJECT_1_DATA_VOLUME_OR_LATENCY]</p>
+      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-252730?style=flat-square&logo=pytorch&logoColor=A9FEF7" alt="PyTorch"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"></p>
+      <p><a href="https://github.com/vihaikel/[PROJECT_1_REPO]">View Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>[PROJECT_2_TITLE]</h3>
+      <p><code>ETL Data Pipeline</code></p>
+      <p>[PROJECT_2_DESCRIPTION]</p>
+      <p><b>Results:</b> [PROJECT_2_ACCURACY_OR_F1] · [PROJECT_2_DATA_VOLUME_OR_LATENCY]</p>
+      <p><img src="https://img.shields.io/badge/Apache_Spark-252730?style=flat-square&logo=apachespark&logoColor=A9FEF7" alt="Apache Spark"> <img src="https://img.shields.io/badge/Airflow-252730?style=flat-square&logo=apacheairflow&logoColor=A9FEF7" alt="Airflow"> <img src="https://img.shields.io/badge/PostgreSQL-252730?style=flat-square&logo=postgresql&logoColor=A9FEF7" alt="PostgreSQL"></p>
+      <p><a href="https://github.com/vihaikel/[PROJECT_2_REPO]">View Repository →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <!-- SLOT 3 OFF
+    <td width="50%" valign="top">
+      <h3>[PROJECT_3_TITLE]</h3>
+      <p><code>NLP/CV</code></p>
+      <p>[PROJECT_3_DESCRIPTION]</p>
+      <p><b>Results:</b> [PROJECT_3_ACCURACY_OR_F1] · [PROJECT_3_DATA_VOLUME_OR_LATENCY]</p>
+      <p><img src="https://img.shields.io/badge/Python-252730?style=flat-square&logo=python&logoColor=A9FEF7" alt="Python"> <img src="https://img.shields.io/badge/TensorFlow-252730?style=flat-square&logo=tensorflow&logoColor=A9FEF7" alt="TensorFlow"> <img src="https://img.shields.io/badge/scikit--learn-252730?style=flat-square&logo=scikitlearn&logoColor=A9FEF7" alt="scikit-learn"></p>
+      <p><a href="https://github.com/vihaikel/[PROJECT_3_REPO]">View Repository →</a></p>
+    </td>
+    END SLOT 3 -->
+    <!-- SLOT 4 OFF
+    <td width="50%" valign="top">
+      <h3>[PROJECT_4_TITLE]</h3>
+      <p><code>MLOps</code></p>
+      <p>[PROJECT_4_DESCRIPTION]</p>
+      <p><b>Results:</b> [PROJECT_4_ACCURACY_OR_F1] · [PROJECT_4_DATA_VOLUME_OR_LATENCY]</p>
+      <p><img src="https://img.shields.io/badge/Docker-252730?style=flat-square&logo=docker&logoColor=A9FEF7" alt="Docker"> <img src="https://img.shields.io/badge/FastAPI-252730?style=flat-square&logo=fastapi&logoColor=A9FEF7" alt="FastAPI"> <img src="https://img.shields.io/badge/Linux-252730?style=flat-square&logo=linux&logoColor=A9FEF7" alt="Linux"></p>
+      <p><a href="https://github.com/vihaikel/[PROJECT_4_REPO]">View Repository →</a></p>
+    </td>
+    END SLOT 4 -->
+  </tr>
+</table>
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vihaikel/vihaikel/cards/summary-dark.svg" width="400" alt="Commits, pull requests, reviews and issues">
+  <img src="https://raw.githubusercontent.com/vihaikel/vihaikel/cards/languages-dark.svg" width="400" alt="Most used languages">
+  <img src="https://raw.githubusercontent.com/vihaikel/vihaikel/cards/streaks-dark.svg" width="400" alt="Current streak, longest streak and active days">
+  <img src="https://raw.githubusercontent.com/vihaikel/vihaikel/cards/weekly-dark.svg" width="400" alt="Weekly rhythm">
+</p>
+
+<!-- Pull requests merged into other people's projects. Move this into the block above once you have some:
+  <img src="https://raw.githubusercontent.com/vihaikel/vihaikel/cards/contributions-dark.svg" width="400" alt="Notable contributions">
+-->
+
+## Contribution History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-animation-dark.svg">
+  <img src="assets/github-contribution-animation.svg" width="100%" alt="A turret shooting the squares of my GitHub contribution graph">
+</picture>
