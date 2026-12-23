@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '39 */2 * * *' # every 2 hours
   workflow_dispatch:
+  push: # refresh right away when the settings change
+    branches: [main]
+    paths: [cool-readme.yml, .github/workflows/cool-readme.yml]
 
 permissions:
   contents: write
@@ -16,7 +19,8 @@ jobs:
       - uses: actions/checkout@v7
       - uses: pedrocatalao/github-cool-readme@v1
         with:
-          token: ${{ secrets.CARDS_TOKEN }}
+          # Without the CARDS_TOKEN secret, the built-in token is used and only public work is counted.
+          token: ${{ secrets.CARDS_TOKEN || github.token }}
           output: ${{ runner.temp }}/cards
       # The cards live on their own branch as a single commit, so main's history stays clean.
       - name: Publish the cards on the cards branch
