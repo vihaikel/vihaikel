@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Yoan Fandi Effendi. ML/AI Engineering and Data Engineering.">
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Yoan Fandi Effendi. ML/AI Engineering and Data Science">
 
 **Informatics Engineering undergraduate** at Universitas Negeri Surabaya (UNESA) · Banyuwangi, Indonesia
 
