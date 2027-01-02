@@ -178,8 +178,8 @@
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s0.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s0.end+0.12s"/>
     </circle>
-    <circle cx="287" cy="21" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="287" cy="21" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s1.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s1.end+0.12s"/>
     </circle>
@@ -349,8 +349,8 @@
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s7.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s7.end+0.12s"/>
     </circle>
-    <circle cx="567" cy="63" r="6" fill="#30a14e">
-      <set attributeName="fill" to="#30a14e" begin="cycle.begin"/>
+    <circle cx="567" cy="63" r="6" fill="#40c463">
+      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s8.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s8.end+0.12s"/>
     </circle>
@@ -385,8 +385,8 @@
     <circle cx="609" cy="7" r="6" fill="#ebedf0"/>
     <circle cx="609" cy="21" r="6" fill="#ebedf0"/>
     <circle cx="609" cy="35" r="6" fill="#ebedf0"/>
-    <circle cx="609" cy="49" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="609" cy="49" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s12.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s12.end+0.12s"/>
     </circle>
@@ -395,8 +395,8 @@
     <circle cx="609" cy="91" r="6" fill="#ebedf0"/>
     <circle cx="623" cy="7" r="6" fill="#ebedf0"/>
     <circle cx="623" cy="21" r="6" fill="#ebedf0"/>
-    <circle cx="623" cy="35" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="623" cy="35" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s13.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s13.end+0.12s"/>
     </circle>
@@ -404,13 +404,13 @@
     <circle cx="623" cy="63" r="6" fill="#ebedf0"/>
     <circle cx="623" cy="77" r="6" fill="#ebedf0"/>
     <circle cx="623" cy="91" r="6" fill="#ebedf0"/>
-    <circle cx="637" cy="7" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="637" cy="7" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s14.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s14.end+0.12s"/>
     </circle>
-    <circle cx="637" cy="21" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="637" cy="21" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s15.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s15.end+0.12s"/>
     </circle>
@@ -429,28 +429,28 @@
       <set attributeName="fill" to="#ebedf0" begin="s17.end+0.12s"/>
     </circle>
     <circle cx="651" cy="21" r="6" fill="#ebedf0"/>
-    <circle cx="651" cy="35" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="651" cy="35" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s18.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s18.end+0.12s"/>
     </circle>
     <circle cx="651" cy="49" r="6" fill="#ebedf0"/>
     <circle cx="651" cy="63" r="6" fill="#ebedf0"/>
     <circle cx="651" cy="77" r="6" fill="#ebedf0"/>
-    <circle cx="651" cy="91" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="651" cy="91" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s19.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s19.end+0.12s"/>
     </circle>
-    <circle cx="665" cy="7" r="6" fill="#216e39">
-      <set attributeName="fill" to="#216e39" begin="cycle.begin"/>
+    <circle cx="665" cy="7" r="6" fill="#30a14e">
+      <set attributeName="fill" to="#30a14e" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s20.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s20.end+0.12s"/>
     </circle>
     <circle cx="665" cy="21" r="6" fill="#ebedf0"/>
     <circle cx="665" cy="35" r="6" fill="#ebedf0"/>
-    <circle cx="665" cy="49" r="6" fill="#216e39">
-      <set attributeName="fill" to="#216e39" begin="cycle.begin"/>
+    <circle cx="665" cy="49" r="6" fill="#40c463">
+      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s21.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s21.end+0.12s"/>
     </circle>
@@ -466,13 +466,13 @@
     <circle cx="679" cy="91" r="6" fill="#ebedf0"/>
     <circle cx="693" cy="7" r="6" fill="#ebedf0"/>
     <circle cx="693" cy="21" r="6" fill="#ebedf0"/>
-    <circle cx="693" cy="35" r="6" fill="#216e39">
-      <set attributeName="fill" to="#216e39" begin="cycle.begin"/>
+    <circle cx="693" cy="35" r="6" fill="#40c463">
+      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s22.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s22.end+0.12s"/>
     </circle>
-    <circle cx="693" cy="49" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="693" cy="49" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s23.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s23.end+0.12s"/>
     </circle>
@@ -485,8 +485,8 @@
     <circle cx="707" cy="49" r="6" fill="#ebedf0"/>
     <circle cx="707" cy="63" r="6" fill="#ebedf0"/>
     <circle cx="707" cy="77" r="6" fill="#ebedf0"/>
-    <circle cx="707" cy="91" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="707" cy="91" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s24.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s24.end+0.12s"/>
     </circle>
@@ -503,8 +503,8 @@
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s26.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s26.end+0.12s"/>
     </circle>
-    <circle cx="721" cy="77" r="6" fill="#30a14e">
-      <set attributeName="fill" to="#30a14e" begin="cycle.begin"/>
+    <circle cx="721" cy="77" r="6" fill="#40c463">
+      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s27.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s27.end+0.12s"/>
     </circle>
@@ -538,11 +538,12 @@
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s33.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s33.end+0.12s"/>
     </circle>
-    <circle cx="735" cy="77" r="6" fill="#40c463">
-      <set attributeName="fill" to="#40c463" begin="cycle.begin"/>
+    <circle cx="735" cy="77" r="6" fill="#216e39">
+      <set attributeName="fill" to="#216e39" begin="cycle.begin"/>
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s34.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#ebedf0" begin="s34.end+0.12s"/>
     </circle>
+    <circle cx="735" cy="91" r="6" fill="#ebedf0"/>
 
   <!-- bullets -->
   
